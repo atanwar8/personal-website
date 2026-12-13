@@ -82,10 +82,10 @@ export const SKILL_GROUPS: Skill[] = [
   { name: "Go-to-Market Strategy", symbol: "Gt", family: "Strategy", usedIn: ["CooperSurgical"] },
   { name: "Roadmapping", symbol: "Rm", family: "Strategy", usedIn: ["Toyota Material Handling", "Kelley MSIS research"] },
   { name: "Requirements Gathering", symbol: "Rq", family: "Strategy", usedIn: ["Toyota Material Handling", "Kelley MSIS research"] },
-  { name: "Business Case Development", symbol: "Bc", family: "Strategy", usedIn: ["Allianz Life × EY"] },
+  { name: "Business Case Development", symbol: "Bc", family: "Strategy", usedIn: ["EY & Allianz Life"] },
   { name: "Structured Problem-Solving", symbol: "Sp", family: "Strategy", usedIn: [] },
   { name: "Agile (Scrum/Kanban)", symbol: "Ag", family: "Strategy", usedIn: ["MSIS coursework"] },
-  { name: "Stakeholder Management", symbol: "Sm", family: "Strategy", usedIn: ["Deloitte", "Allianz Life × EY"] },
+  { name: "Stakeholder Management", symbol: "Sm", family: "Strategy", usedIn: ["Deloitte", "EY & Allianz Life"] },
   // Analytics
   { name: "Python", symbol: "Py", family: "Analytics", logo: "python", usedIn: ["Cornell VC Data Science Lab", "CooperSurgical"] },
   { name: "SQL", symbol: "Sq", family: "Analytics", usedIn: ["Cornell VC Data Science Lab", "BDO Global"] },
@@ -117,8 +117,8 @@ export const SKILL_GROUPS: Skill[] = [
   { name: "CRM Management", symbol: "Cr", family: "Commercial", usedIn: ["CooperSurgical"] },
   { name: "Market & Competitive Research", symbol: "Mr", family: "Commercial", usedIn: ["Deloitte"] },
   // Finance
-  { name: "Financial Modeling", symbol: "Fm", family: "Finance", usedIn: ["Allianz Life × EY", "MSIS coursework"] },
-  { name: "ROI & NPV Analysis", symbol: "Rn", family: "Finance", usedIn: ["Allianz Life × EY"] },
+  { name: "Financial Modeling", symbol: "Fm", family: "Finance", usedIn: ["EY & Allianz Life", "MSIS coursework"] },
+  { name: "ROI & NPV Analysis", symbol: "Rn", family: "Finance", usedIn: ["EY & Allianz Life"] },
   { name: "Budgeting", symbol: "Bu", family: "Finance", usedIn: ["BDO Global"] },
   { name: "Variance Analysis", symbol: "Va", family: "Finance", usedIn: [] },
   { name: "KPI Development", symbol: "Kp", family: "Finance", usedIn: ["BDO Global"] },
@@ -232,7 +232,7 @@ export const PROJECTS: Project[] = [
     id: "allianz",
     index: "03",
     title: "IAM Transformation Business Case & ROI Strategy",
-    client: "Allianz Life × EY",
+    client: "EY & Allianz Life",
     kicker: "Kelley School of Business",
     dates: "Oct 2025 – Nov 2025",
     description:
@@ -344,7 +344,7 @@ export const EXPERIENCE: PathStop[] = [
   {
     kind: "education",
     year: "2026",
-    dates: "Expected Dec 2026",
+    dates: "Graduated December 2026",
     title: "M.S. Information Systems (MSIS)",
     place: "Indiana University, Kelley School of Business",
     detail: [
@@ -410,14 +410,14 @@ export const MAP_PLACES: MapPlace[] = [
     id: "edelweiss", label: "Edelweiss", place: "Edelweiss Financial Services Limited", kind: "Internships", t: 2021.5, logo: "edelweiss",
     roles: [
       {
-        title: "Investment Research and Analysis Intern", dates: "Jun 2022 – Aug 2022",
+        title: "Investment Research and Analysis Intern", dates: "2022",
         points: [
           "Conducted in-depth industry research on the global ball bearings sector by analyzing market size, end-use applications, and product diversification to assess overall industry growth potential.",
           "Evaluated supply chain dynamics and cost structures, benchmarking global market leaders to assess competitive positioning.",
         ],
       },
       {
-        title: "Sector Investment and Research Intern", dates: "May 2021 – Jul 2021",
+        title: "Sector Investment and Research Intern", dates: "2021",
         points: [
           "Produced investor reports on Dixon Technologies by evaluating manufacturing capacity, demand trends, and market dynamics to identify key growth drivers and investment risks.",
           "Authored equity research on Adani Ports, analyzing operational performance of global port operators, financial trends, and industry benchmarks to assess competitive positioning and long-term value potential.",
@@ -429,7 +429,7 @@ export const MAP_PLACES: MapPlace[] = [
   {
     id: "cornell", label: "Cornell", place: "Cornell University", kind: "Research", t: 2022.7, logo: "cornell",
     roles: [{
-      title: "Research Assistant, Venture Capital Data Science Lab", dates: "Aug 2022 – Nov 2022",
+      title: "Research Assistant, Venture Capital Data Science Lab", dates: "2022",
       points: [
         "Consolidated, cleaned, and validated records from venture capital firms using Python and Excel, applying statistical modeling and optimization techniques to resolve data inconsistencies and achieve analytical accuracy for academic research publication.",
         "Analyzed 10+ years of multi-source VC investment data using statistical methods to identify funding trends and sector-specific strategies, delivering insights that drove portfolio performance reviews and capital allocation decisions.",
@@ -440,7 +440,7 @@ export const MAP_PLACES: MapPlace[] = [
   {
     id: "bdo", label: "BDO", place: "BDO Global LLP", kind: "Internships", t: 2023.5, logo: "bdo",
     roles: [{
-      title: "Business Intelligence Summer Analyst", dates: "Jun 2023 – Aug 2023",
+      title: "Business Intelligence Summer Analyst", dates: "2023",
       points: [
         "Designed 5+ executive-level Power BI dashboards integrating cross-functional SQL data sources, enabling real-time performance monitoring of revenue, expense, and profitability KPIs across client portfolios for C-suite decision-making.",
         "Analyzed product performance KPIs and benchmarked against industry competitors to identify market positioning gaps, informing strategic recommendations that improved revenue performance and competitive differentiation.",
@@ -451,7 +451,7 @@ export const MAP_PLACES: MapPlace[] = [
   {
     id: "deloitte", label: "Deloitte", place: "Deloitte", kind: "Internships", t: 2024.5, logo: "deloitte",
     roles: [{
-      title: "Assurance Management Analyst", dates: "Jun 2024 – Dec 2024",
+      title: "Assurance Management Analyst", dates: "2024",
       points: [
         "Supported IPO readiness for 3 clients through regulatory compliance analysis and ERP data migration risk assessment (IGAAP to Ind AS), translating complex technical findings into structured implementation roadmaps addressing M&A accounting treatment.",
         "Identified 20+ potential IPO candidates through market and sector analysis, delivering full audit support including financial risk assessments, process walkthroughs, and compliance testing, in collaboration with senior auditors and leadership.",
@@ -462,7 +462,7 @@ export const MAP_PLACES: MapPlace[] = [
   {
     id: "msis-research", label: "MSIS research", place: "Research Assistant, Kelley MSIS", kind: "Research", t: 2025.55, logo: "kelley",
     roles: [{
-      title: "Research Assistant, AI Systems & Machine Learning (under MSIS Program Chair)", dates: "Jul 2025 – Aug 2025",
+      title: "Research Assistant, AI Systems & Machine Learning (under MSIS Program Chair)", dates: "2025",
       points: [
         "Engineered an AI research workflow using N8N to automate real-time data ingestion from the USDA website, feeding structured outputs into Google TimesFM 2.5 and ensemble forecasting models to solve large-scale ingredient price prediction challenges in supply chain optimization.",
         "Researched deep learning and prompt tuning techniques across AI-assisted development platforms (Claude, Windsurf, Copilot), systematically benchmarking capabilities, limitations, and workflow integration patterns.",
@@ -475,7 +475,7 @@ export const MAP_PLACES: MapPlace[] = [
   {
     id: "kelley-bs", label: "Kelley · BS", place: "Kelley School of Business, Indiana University", kind: "Education", t: 2025.62, logo: "kelley",
     roles: [{
-      title: "B.S.B in Information Systems & Business Analytics", dates: "Aug 2025 · Major GPA 3.81 / 4.00",
+      title: "B.S.B in Information Systems & Business Analytics", dates: "2025 · Major GPA 3.81 / 4.00",
       points: [
         "Academic research paper: applied a transaction cost economics framework to evaluate how interfirm governance structures influence strategic pivots in startups, identifying key cost and control trade-offs.",
         "Peer Tutor, K201 & K303 (Computer in Business): guided 200+ students in Excel, databases, and enterprise systems through hands-on instruction.",
@@ -484,9 +484,9 @@ export const MAP_PLACES: MapPlace[] = [
     skills: ["Excel", "SQL", "SAP S/4HANA"],
   },
   {
-    id: "allianz", label: "Allianz × EY", place: "Allianz Life × EY", kind: "Projects", t: 2025.8, logo: "allianz",
+    id: "allianz", label: "EY & Allianz Life", place: "EY & Allianz Life", kind: "Projects", t: 2025.8, logo: "ey.svg",
     roles: [{
-      title: "Cybersecurity Investment Financial Analysis – IAM Transformation", dates: "Oct 2025 – Nov 2025",
+      title: "Cybersecurity Investment Financial Analysis – IAM Transformation", dates: "2025",
       points: [
         "Built a risk-adjusted financial model quantifying $18.77M in projected net benefits by statistically modeling breach probability distributions, operational efficiency gains, and compliance cost reductions across a 5-year horizon.",
         "Executed a complete DCF and WACC analysis on an $11M IAM investment to deliver a $6.45M NPV, 68% ROI, and Year-1 breakeven projection; presented sensitivity analysis to EY Cyber Consulting leadership.",
@@ -497,7 +497,7 @@ export const MAP_PLACES: MapPlace[] = [
   {
     id: "toyota", label: "Toyota", place: "Toyota Material Handling North America", kind: "Projects", t: 2025.9, logo: "toyota",
     roles: [{
-      title: "Unified Digital Enterprise Product Strategy", dates: "Nov 2025 – Dec 2025",
+      title: "Unified Digital Enterprise Product Strategy", dates: "2025",
       points: [
         "Hybrid SAP S/4HANA, SAP BTP and API Mesh architecture.",
         "Snowflake Medallion lakehouse over SAP ECC, JDE and legacy SQL.",
@@ -509,7 +509,7 @@ export const MAP_PLACES: MapPlace[] = [
   {
     id: "smart-stock", label: "Smart Stock AI", place: "Smart Stock AI", kind: "Projects", t: 2025.65,
     roles: [{
-      title: "AI Ingredient-Price Forecasting", dates: "Jul 2025 – Aug 2025",
+      title: "AI Ingredient-Price Forecasting", dates: "2025",
       points: [
         "Automated USDA Market News price ingestion with N8N.",
         "7- and 30-day forecasts with Google TimesFM, tested against ARIMA.",
@@ -521,10 +521,11 @@ export const MAP_PLACES: MapPlace[] = [
   {
     id: "coopersurgical", label: "CooperSurgical", place: "CooperSurgical", kind: "Internships", t: 2026.45, logo: "coopersurgical",
     roles: [{
-      title: "Strategy & Operations Summer Analyst", dates: "Jun 2026 – Aug 2026",
+      title: "Strategy & Operations Summer Analyst", dates: "2026",
       points: [
-        "Built an account segmentation model across 38K+ IVF clinic accounts, tiering them into 12 segments and surfacing the top 50 provider networks for 2027 go-to-market planning.",
-        "Reconciled 2,000+ product links in a single run by automating a manual line-by-line audit with Excel and web-scraping workflows.",
+        "Shaped the 2027 go-to-market strategy by building a customer segmentation model for IVF clinic accounts, giving the sales and marketing teams a clear view of which clinic networks to prioritize.",
+        "Automated the product catalog audit with Python web scraping and Excel, replacing a slow manual review with a repeatable check that catches broken product links before they reach customers.",
+        "Lowered marketing collateral costs by analyzing demand trends, inventory costs and product performance, then retiring outdated, low-return brochures to simplify the customer portfolio.",
       ],
     }],
     skills: ["Segmentation", "Excel", "Web scraping", "Salesforce", "Python", "Market research"],
@@ -545,7 +546,7 @@ export const MAP_PLACES: MapPlace[] = [
   {
     id: "kelley-msis", label: "Kelley · MSIS", place: "Kelley School of Business, Indiana University", kind: "Education", t: 2026.9, logo: "kelley",
     roles: [{
-      title: "Master of Science in Information Systems (MSIS); Computer Science & Data Science", dates: "Expected Dec 2026",
+      title: "Master of Science in Information Systems (MSIS); Computer Science & Data Science", dates: "Graduated December 2026",
       points: [
         "Coursework: Tech Consulting, Financial Modeling, AI Workflows & Governance, Cloud Architecture (AWS), SAP S/4HANA, Agile.",
       ],
@@ -570,7 +571,7 @@ export type Achievement = {
 export const ACHIEVEMENTS: Achievement[] = [
   { value: 38, suffix: "K+", label: "IVF clinic accounts", caption: "Segmented into 12 tiers; top 50 networks surfaced for 2027 GTM", source: "CooperSurgical · 2026", icon: "segments" },
   { value: 2000, suffix: "+", label: "Product links reconciled", caption: "In a single automated run, replacing a line-by-line audit", source: "CooperSurgical · 2026", icon: "links" },
-  { value: 18.77, decimals: 2, prefix: "$", suffix: "M", label: "Projected net benefits", caption: "$11M IAM investment case · $6.45M NPV · 68% ROI", source: "Allianz Life × EY · 2025", icon: "roi" },
+  { value: 18.77, decimals: 2, prefix: "$", suffix: "M", label: "Projected net benefits", caption: "$11M IAM investment case · $6.45M NPV · 68% ROI", source: "EY & Allianz Life · 2025", icon: "roi" },
   { value: 41, label: "Cross-team dependencies", caption: "Modeled across 10 teams to predict how one change ripples", source: "Grainger Inc · 2026", icon: "network" },
   { value: 10, suffix: "+ yrs", label: "VC investment data", caption: "Consolidated and cleaned with Python and SQL", source: "Cornell University · 2022", icon: "archive" },
   { value: 20, suffix: "+", label: "IPO candidates identified", caption: "From market, sector and financial trend analysis", source: "Deloitte · 2024", icon: "search" },

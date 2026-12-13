@@ -22,7 +22,7 @@ const GRAD: Stop = {
   roles: [{
     title: "M.S. Information Systems · Kelley School of Business", dates: "December 2026",
     points: [
-      "Finishing my MSIS at Kelley, after a B.S. in Information Systems and Business Analytics.",
+      "Finished my MSIS at Kelley, after a B.S. in Information Systems and Business Analytics.",
     ],
   }],
 };
@@ -31,7 +31,8 @@ const KIND_COLOR: Record<MapKind, string> = {Internships: "#3b6fd4", Research: "
 
 function Mark({stop, size}: {stop: Stop; size: number}) {
   if (stop.avatar) return <Image unoptimized src="/aryan-avatar-memoji.png" width={size} height={size} alt="" className="zz-avatar-img" />;
-  if (stop.logo) return <Image unoptimized src={`/organizations/${stop.logo}.png`} width={size} height={size} alt="" />;
+  // Logos are PNG unless the name carries its own extension (the EY mark is an SVG).
+  if (stop.logo) return <Image unoptimized src={`/organizations/${stop.logo}${stop.logo.includes(".") ? "" : ".png"}`} width={size} height={size} alt="" />;
   return (
     <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
       <rect x="2" y="2" width="28" height="28" rx="8" fill="#e6efe2" />
